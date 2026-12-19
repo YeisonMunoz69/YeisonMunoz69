@@ -18,7 +18,7 @@
 <a href="https://github.com/YeisonMunoz69/DidaxIA-Universidad"><picture><source media="(max-width: 650px)" srcset="./assets/didaxia-es-sm.svg"><img width="49%" src="./assets/didaxia-es.svg" alt="DidaxIA. Código del tutor de cálculo diferencial."></picture></a>
 <a href="https://v3.silogia.org/"><picture><source media="(max-width: 650px)" srcset="./assets/silogia-es-sm.svg"><img width="49%" src="./assets/silogia-es.svg" alt="Silogia v3. Sugerencias para textos argumentativos."></picture></a><br>
 <a href="https://github.com/YeisonMunoz69/PocketMentorEDU"><picture><source media="(max-width: 650px)" srcset="./assets/pocket-es-sm.svg"><img width="49%" src="./assets/pocket-es.svg" alt="PocketMentorEDU. Tutor portátil sin conexión."></picture></a>
-<a href="https://github.com/fdk06/Restaurante-Native/pull/5"><picture><source media="(max-width: 650px)" srcset="./assets/encanto-es-sm.svg"><img width="49%" src="./assets/encanto-es.svg" alt="El Encanto. Mi contribución de autenticación móvil en React Native."></picture></a>
+<a href="https://github.com/YeisonMunoz69/Restaurante-Native"><picture><source media="(max-width: 650px)" srcset="./assets/encanto-es-sm.svg"><img width="49%" src="./assets/encanto-es.svg" alt="El Encanto Campestre. Aplicación en React Native para consultar la carta y reservar una mesa, en pruebas internas."></picture></a>
 </p>
 
 [Datos agregados de DidaxIA](https://github.com/YeisonMunoz69/didaxia-research-artifacts) · [Mi aporte a Silogia](https://v3.silogia.org/contact) · [Aplicación móvil](https://github.com/YeisonMunoz69/Restaurante-Native)

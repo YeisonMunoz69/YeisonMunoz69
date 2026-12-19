@@ -18,7 +18,7 @@ How do you give a student a hint without solving the problem for them? I explore
 <a href="https://github.com/YeisonMunoz69/DidaxIA-Universidad"><picture><source media="(max-width: 650px)" srcset="./assets/didaxia-en-sm.svg"><img width="49%" src="./assets/didaxia-en.svg" alt="DidaxIA. Source code for the differential calculus tutor."></picture></a>
 <a href="https://v3.silogia.org/"><picture><source media="(max-width: 650px)" srcset="./assets/silogia-en-sm.svg"><img width="49%" src="./assets/silogia-en.svg" alt="Silogia v3. Feedback on argumentative writing."></picture></a><br>
 <a href="https://github.com/YeisonMunoz69/PocketMentorEDU"><picture><source media="(max-width: 650px)" srcset="./assets/pocket-en-sm.svg"><img width="49%" src="./assets/pocket-en.svg" alt="PocketMentorEDU. Portable offline tutor."></picture></a>
-<a href="https://github.com/fdk06/Restaurante-Native/pull/5"><picture><source media="(max-width: 650px)" srcset="./assets/encanto-en-sm.svg"><img width="49%" src="./assets/encanto-en.svg" alt="El Encanto. My React Native contribution to mobile authentication."></picture></a>
+<a href="https://github.com/YeisonMunoz69/Restaurante-Native"><picture><source media="(max-width: 650px)" srcset="./assets/encanto-en-sm.svg"><img width="49%" src="./assets/encanto-en.svg" alt="El Encanto Campestre. React Native app for menus and table reservations, currently in internal testing."></picture></a>
 </p>
 
 [DidaxIA research data](https://github.com/YeisonMunoz69/didaxia-research-artifacts) · [My role in Silogia](https://v3.silogia.org/contact) · [Mobile app](https://github.com/YeisonMunoz69/Restaurante-Native)
