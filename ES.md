@@ -2,7 +2,9 @@
 
 <picture><source media="(max-width: 650px)" srcset="./assets/hero-es-sm.svg"><img width="100%" src="./assets/hero-es.svg" alt="Yeison Javier Muñoz Gómez · Investigador en IA y desarrollador de software · Popayán y Cali, Colombia"></picture>
 
-¿Cómo dar una pista sin resolverle el ejercicio al estudiante? En el semillero **BetaBit** de UNIMAYOR investigo esa pregunta con [DidaxIA](https://didaxia.pro/). También desarrollo software a la medida. En dos notarías, recorrí cada puesto para enseñar al personal a usar el editor de documentos que construí.
+¿Cómo dar una pista sin resolverle el ejercicio al estudiante? En el semillero **BetaBit de UNIMAYOR** lideré la investigación y el desarrollo de [DidaxIA](https://didaxia.pro/), un tutor de cálculo diferencial. Durante un piloto de cuatro semanas, 113 participantes mantuvieron 251 conversaciones con el tutor.
+
+También desarrollo software a la medida. En dos notarías, recorrí cada puesto para enseñar al personal a usar el editor de documentos que construí.
 
 <picture><source media="(max-width: 650px)" srcset="./assets/log-es-sm.svg"><img width="100%" src="./assets/log-es.svg" alt="Trayectoria. Desarrollo independiente desde 2024. BetaBit e IEEE C3 en 2025. Tutoría sin conexión, Silogia v3 y un piloto de DidaxIA con 113 participantes en 2026."></picture>
 
@@ -27,14 +29,16 @@
 
 [Datos agregados de DidaxIA](https://github.com/YeisonMunoz69/didaxia-research-artifacts) · [Mi aporte a Silogia](https://v3.silogia.org/contact) · [Aplicación móvil](https://github.com/YeisonMunoz69/Restaurante-Native)
 
+En **Silogia v3** implementé una búsqueda semántica de ejemplos para quienes revisan un texto argumentativo. Comparé tres estrategias de retroalimentación y evalué 342 sugerencias sobre los mismos 114 fragmentos.
+
 <picture><source media="(max-width: 650px)" srcset="./assets/papers-es-sm.svg"><img width="100%" src="./assets/papers-es.svg" alt="Publicaciones científicas"></picture>
 
 - [Tutoría inteligente sin conexión en equipos con recursos limitados](https://doi.org/10.18041/1900-3803/entramado.2.13645)  
-  Entramado · 2026 · Primer autor
+  Entramado · 2026 · Primer autor. El tutor funcionó desde la misma memoria USB en dos de tres computadores, incluido un portátil sin tarjeta gráfica dedicada.
 - [Arquitectura de un agente web con Scrapy, LangChain y RAG local](https://doi.org/10.1007/978-3-032-28444-0_10)  
-  Springer · 2026 · Segundo autor
+  Advances in Computing · Springer · En línea en 2026 · Segundo autor. En tres dominios, las respuestas alcanzaron un 79 % de relevancia media y un 66,6 % de fidelidad a las fuentes recuperadas.
 - [Comparación de estrategias de fragmentación y codificación de texto](https://doi.org/10.1109/c366505.2025.11340287)  
-  IEEE C3 · 2025 · Primer autor
+  IEEE C3 · 2025 · Primer autor. Comparamos cuatro estrategias y encontramos que los fragmentos muy cortos podían dejar fuera el contexto que el modelo de lenguaje local necesitaba para responder.
 
 <p align="center">
 <a href="https://www.linkedin.com/in/yeison-munozz-pro/"><img src="./assets/link-linkedin.svg" alt="LinkedIn" width="23%"></a>
